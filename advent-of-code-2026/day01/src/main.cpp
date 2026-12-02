@@ -36,7 +36,7 @@ int main() {
 	std::unordered_map<int, int> counter_table;
 	for (auto &x: numbers) {
 		if (counter_table.find(x) == counter_table.end())
-			counter_table[x] = 0;
+			counter_table[x] = 1;
 		else
 			counter_table[x] += 1;
 	}
